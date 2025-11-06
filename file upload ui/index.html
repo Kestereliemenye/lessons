@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To upload file to folder in server</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- To upload a file into a folder on the server  -->
+        <form action="/upload" method="POST" enctype="multipart/form-data">
+            <div>
+            <img  alt="" id="preview">
+             <input type="file" id="file-input" name="file" required>
+        </div>
+            <button type="submit">Upload File</button>
+
+        </form>
+    </div>
+
+    <script src="apps.js"></script>
+    
+</body>
+</html>
